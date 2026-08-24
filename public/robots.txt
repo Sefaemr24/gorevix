@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/*
+Disallow: /panel
+Disallow: /panel/*
+Disallow: /api/
+Disallow: /api/*
+
+Sitemap: https://ais-dev-uvtrkuruxjd6fczi754zbw-216510616427.europe-west2.run.app/sitemap.xml
