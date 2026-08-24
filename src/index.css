@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --theme-primary: #10b981;
+  --theme-secondary: #14b8a6;
+  --theme-accent: #34d399;
+}
+
+[data-theme="emerald"] {
+  --theme-primary: #10b981;
+  --theme-secondary: #14b8a6;
+  --theme-accent: #34d399;
+}
+
+[data-theme="blue"] {
+  --theme-primary: #3b82f6;
+  --theme-secondary: #0ea5e9;
+  --theme-accent: #60a5fa;
+}
+
+[data-theme="violet"] {
+  --theme-primary: #8b5cf6;
+  --theme-secondary: #a855f7;
+  --theme-accent: #c084fc;
+}
+
+[data-theme="amber"] {
+  --theme-primary: #f59e0b;
+  --theme-secondary: #f97316;
+  --theme-accent: #fbbf24;
+}
+
+[data-theme="rose"] {
+  --theme-primary: #f43f5e;
+  --theme-secondary: #ec4899;
+  --theme-accent: #fb7185;
+}
+
+[data-theme="cyan"] {
+  --theme-primary: #06b6d4;
+  --theme-secondary: #3b82f6;
+  --theme-accent: #22d3ee;
+}
+
+::selection {
+  background-color: var(--theme-primary);
+  color: #ffffff;
+}
+
+/* Custom scrollbars */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 9999px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
