@@ -1,0 +1,6 @@
+{
+  "name": "görevKazan",
+  "description": "GörevKazan ile sosyal medya görevlerini tamamla, görevlerini kanıtla ve kazanç elde et.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
